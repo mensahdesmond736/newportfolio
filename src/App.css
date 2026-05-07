@@ -110,7 +110,7 @@ body {
     height: 250px;
     border-radius: 12px;
     object-fit: fill;
-    box-shadow: 20px 20px 0px #f0f7ff;
+    box-shadow: 3px 3px 0px #f0f7ff;
 }
 
 section {
