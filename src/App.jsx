@@ -164,7 +164,7 @@ const App = () => {
             <h4>Web Developer | Freelance</h4>
             <span className="date">2026 - Present</span>
             <ul>
-              <li>Creating appications to solve real-world projects.</li>
+              <li>Creating applications to solve real-world projects.</li>
             </ul>
           </div>
           <div className="experience-item">
