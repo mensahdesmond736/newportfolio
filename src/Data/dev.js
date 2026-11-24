@@ -2,6 +2,7 @@ import youtube from '../assets/youtube.jpg'
 import ride from '../assets/ride.jpg'
 import lumina from '../assets/lumina.jpg'
 import quiz from '../assets/quiz.png'
+import report from '../assets/image.png'
 
 export const dev = [
     {
@@ -35,5 +36,13 @@ export const dev = [
         description: "A dynamic testing application that features timed questions, score tracking, and automated marking schemes. This project highlight my core logic skills in Vanilla JavaScript and my ability to build educational tools.",
         img: quiz,
         link: "https://quiz-app-computing.vercel.app"
+    },
+    {
+        id: 5,
+        title: "Automated School E-Report System",
+        tech: "MS Excel, Data Management, Formulas and Macro",
+        description: "Designed and built an automated digital report card and grading system. Streamlined student score entry, automated grade calculations and class rankings, and generated print-ready academic reports.",
+        img: report,
+        link: "https://youtu.be/5IRoGBARRQk"
     }
 ]

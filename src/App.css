@@ -107,8 +107,8 @@ body {
 
 .profile-pic {
     width: 250px;
-    height: 250px;
-    border-radius: 12px;
+    height: 300px;
+    border-radius: 50px;
     object-fit: fill;
     box-shadow: 3px 3px 0px #f0f7ff;
 }
@@ -130,7 +130,7 @@ h3 {
 }
 .design-project {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
     padding: 20px 0;
 }
@@ -149,7 +149,7 @@ h3 {
 }
 .design-card img{
     width: 100%;
-    height: 400px;
+    height: 500px;
     object-fit: fill;
     border-bottom: 1px solid #f0f0f0;
 }

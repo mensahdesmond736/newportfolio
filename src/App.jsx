@@ -3,7 +3,7 @@ import './App.css'
 import profile from './assets/profile.jpg'
 import { design } from './Data/design'
 import { dev } from './Data/dev'
-import resume from './assets/Desmond_Mensah_Resume.pdf'
+import resume from './assets/Desmond_Mensah_CV.pdf'
 import { FaEnvelope, FaGithub, FaLinkedin, FaFacebook, FaWhatsapp } from 'react-icons/fa'
 import Navbar from './Navbar'
 import Footer from './Footer'
@@ -129,6 +129,7 @@ const App = () => {
               <span className="skill-tag">CSS</span>
               <span className="skill-tag">JavaScript</span>
               <span className="skill-tag">React.js</span>
+              <span className="skill-tag">Node.js</span>
               <span className="skill-tag">Graphic Designing</span>
             </div>
           </div>
@@ -144,6 +145,7 @@ const App = () => {
               <span className="skill-tag">Firebase</span>
               <span className="skill-tag">Microsoft Suite</span>
               <span className="skill-tag">Adobe Photoshop</span>
+              <span className="skill-tag">Figma</span>
             </div>
           </div>
         </div>
@@ -173,7 +175,13 @@ const App = () => {
             <ul>
               <li>Established a private ICT training hub to provide intensive training in <strong>Computing</strong> for students aged 7 and above.</li>
               <li>Managing the academy's official operations, including students admissions, curriculum development, and technical facility management.</li>
-              <li>Teaching both online and in-person sessions.</li>
+            </ul>
+          </div>
+          <div className="experience-item">
+            <h4>Project & Operations Intern | Simpliexpand</h4>
+            <span className="date">2024 - Present</span>
+            <ul>
+              <li>Collaborated on digital project tasks and team deliverables, coordinating workflows and progress tracking through Asana and Slack.</li>
             </ul>
           </div>
           <div className="experience-item">
@@ -183,11 +191,13 @@ const App = () => {
               <li>Leading ICT instruction for students based on the <strong>GES Curriculum</strong>, focusing on both theoretical and practical technology skills.</li>
               <li>Simplfying complex computing concepts to help students master hardware and sofware logic.</li>
               <li>Preparing the next generation of tech talent through hands-on classroom activities and digital literacy programs.</li>
+              <li>Managing technical infrastructure, school databases and digital report card systems.</li>
+              <li>Design official school flyers, promotion materials and digital visual assets.</li>
             </ul>
           </div>
           <div className="experience-item">
             <h4>Graphic Designer | Freelance</h4>
-            <span className="date">2022 - Present</span>
+            <span className="date">2024 - Present</span>
             <ul>
               <li>Designing clean, modern visual identites and high-white-space digital interfaces for various clients.</li>
             </ul>
@@ -200,9 +210,16 @@ const App = () => {
         <div className="edu-grid">
           <div className="edu-card">
             <div className="dot"></div>
+            <h4>BSc Computer Science</h4>
+            <span className="edu-date">2026-2028</span>
+            <p>Ghana Communication Technology University. Focusing on software development, database architecture, Artificial Intelligence and human-computer interaction.
+            </p>
+          </div>
+          <div className="edu-card">
+            <div className="dot"></div>
             <h4>Diploma in Computer Science</h4>
             <span className="edu-date">2025-2026</span>
-            <p>Ghana Communication Technology University. Focus on programming, software methodologies, and computing fundamentals.
+            <p>Ghana Communication Technology University. Focusing on programming, software methodologies, and computing fundamentals.
             </p>
           </div>
           <div className="edu-card">
@@ -211,12 +228,6 @@ const App = () => {
             <span className="edu-date">2022-2024</span>
             <p>Okuapemman School. Electives: Physics, Chemistry, Biology, and Elective Mathematics.
             </p>
-          </div>
-          <div className="edu-card">
-            <div className="dot"></div>
-            <h4>BECE - JHS</h4>
-            <span className="edu-date">2018-2021</span>
-            <p>Okuapemman Basic School.</p>
           </div>
         </div>
       </div>
@@ -244,7 +255,8 @@ const App = () => {
 
       {selectedImg && (
       <div className="lightbox-overlay" onClick={() => setSelectedImg(null)}>
-        <div className="lightbox-content">
+        <div className="lightbox-content" onClick={(e) => e.stopPropagation()}>
+          <button type='button' className='close-btn' onClick={() => setSelectedImg(null)}>&times;</button>
           <img src={selectedImg} alt="Preview" />
           <span className="close-btn">&times;</span>
         </div>
@@ -252,6 +264,7 @@ const App = () => {
       )}
 
       <div className="dev-project">
+      <h3>Development Projects</h3>
         <div className="projects-grid">
           {dev.map((project) => (
             <div className="project-card" key={project.id}>
